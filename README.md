@@ -8,6 +8,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/fenilbp2301/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:digitalfenilpatel@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://leetcode.com/u/Fenil2301/"><img src="https://img.shields.io/badge/LeetCode-Fenil2301-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+  <a href="https://www.codechef.com/users/msu_16134"><img src="https://img.shields.io/badge/CodeChef-msu__16134-5B4638?style=for-the-badge&logo=codechef&logoColor=white" /></a>
 </p>
 
 ---
@@ -43,9 +45,7 @@
 ---
 
 ### 🤝 Let's Connect
-I'm open to internships, collaborations, and projects involving full-stack development and AI automation.
-
-📩 **digitalfenilpatel@gmail.com**
+I'm open to internships, collaborations, and projects involving full-stack development and AI automation. Reach me through the LinkedIn and Email buttons at the top of this page.
 
 ---
 
