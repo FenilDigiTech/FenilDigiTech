@@ -51,7 +51,7 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/fesan-dark.svg" />
 <source media="(prefers-color-scheme: light)" srcset="./assets/cards/fesan-light.svg" />
-<img width="49%" alt="FeSan Sports Club — Mobile-first court booking, loyalty & tournaments" src="./assets/cards/fesan-dark.svg" />
+<img width="49%" alt="FeSan Sports Club — Mobile-first pool table booking, loyalty & tournaments" src="./assets/cards/fesan-dark.svg" />
 </picture>
 </a>
 </p>
@@ -115,7 +115,7 @@
 | 🏥 **MyDoctorBook** | AI-powered doctor discovery & appointment platform | 🔒 Private · [Live ↗](https://mydoctorbook.in) |
 | 🏠 **Interior Automate** | Business OS for interior designers & architects | 🔒 Private · [Live ↗](https://interiorautomate.com) |
 | 🛒 **RetailOS** | Multi-branch retail billing, staff & role management | [Code](https://github.com/FenilDigiTech/RetailOS) · [Live ↗](https://fenildigitech.github.io/RetailOS/) |
-| 🏸 **FeSan Sports Club** | Mobile-first court booking, loyalty & tournaments | [Code](https://github.com/FenilDigiTech/FeSan-SportsClub) · [Live ↗](https://fenildigitech.github.io/FeSan-SportsClub/) |
+| 🎱 **FeSan Sports Club** | Mobile-first pool table booking, loyalty & tournaments | [Code](https://github.com/FenilDigiTech/FeSan-SportsClub) · [Live ↗](https://fenildigitech.github.io/FeSan-SportsClub/) |
 | 🩺 **Akash Hospital** | Multispeciality hospital website, Surat | [Code](https://github.com/FenilDigiTech/Akash-hospital) · [Live ↗](https://dazzling-rosybrown-meerkat-45.hostingersite.com/) |
 | 🧋 **175°C Bakery & Cafe** | Immersive 3D boba cafe site with live menu admin | [Code](https://github.com/FenilDigiTech/175c-Cafe) · [Live ↗](https://buoyant-mediumseagreen-jay-14.hostingersite.com/) |
 | 🥊 **Knockout Fitness** | High-energy gym website that converts visitors | [Code](https://github.com/FenilDigiTech/Knockout-Fitness) · [Live ↗](https://darkgrey-goldfish-274776.hostingersite.com/) |
