@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="466" viewBox="0 0 1000 466" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <style>
+      .l{opacity:0;animation:in .45s ease forwards}
+      @keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+      .cur{opacity:0;animation:show .01s forwards,blink 1s step-end infinite}
+      @keyframes show{to{opacity:1}}
+      @keyframes blink{50%{fill-opacity:0}}
+      .spin{stroke-dasharray:60 18;transform-origin:center;transform-box:fill-box;animation:rot 14s linear infinite}
+      @keyframes rot{to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="464" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 15a14 14 0 0 1 14-14h970a14 14 0 0 1 14 14v29H1z" fill="#161b22"/>
+  <line x1="1" y1="44" x2="999" y2="44" stroke="#30363d"/>
+  <circle cx="26" cy="23" r="6" fill="#ff5f57"/><circle cx="46" cy="23" r="6" fill="#febc2e"/><circle cx="66" cy="23" r="6" fill="#28c840"/>
+  <text x="500.0" y="28" text-anchor="middle" fill="#8b949e" font-size="13">fenil@digitech: ~ — zsh</text>
+  <rect x="0" y="462" width="1000" height="3" fill="url(#g)" rx="1.5" opacity=".85"/>
+  <text x="36" y="92" class="l" xml:space="preserve" style="animation-delay:0.35s"><tspan fill="#7ee787">fenil@digitech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text><text x="36" y="118" class="l" xml:space="preserve" style="animation-delay:0.63s"><tspan fill="#e6edf3" font-weight="700">Fenil Patel</tspan><tspan fill="#8b949e">  ·  Full-Stack Developer  ·  Applied AI/ML Student</tspan></text><text x="36" y="150" class="l" xml:space="preserve" style="animation-delay:0.91s"><tspan fill="#7ee787">fenil@digitech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat profile.json</tspan></text><text x="36" y="176" class="l" xml:space="preserve" style="animation-delay:1.19s"><tspan fill="#ff7b72">study     </tspan><tspan fill="#8b949e"> → </tspan><tspan fill="#a5d6ff">B.Tech Applied AI/ML @ Polaris School of Technology (2026–30)</tspan></text><text x="36" y="200" class="l" xml:space="preserve" style="animation-delay:1.47s"><tspan fill="#ff7b72">location  </tspan><tspan fill="#8b949e"> → </tspan><tspan fill="#a5d6ff">Surat, Gujarat, India</tspan></text><text x="36" y="224" class="l" xml:space="preserve" style="animation-delay:1.75s"><tspan fill="#ff7b72">shipped   </tspan><tspan fill="#8b949e"> → </tspan><tspan fill="#a5d6ff">10+ web apps &amp; SaaS products for real businesses</tspan></text><text x="36" y="248" class="l" xml:space="preserve" style="animation-delay:2.03s"><tspan fill="#ff7b72">focus     </tspan><tspan fill="#8b949e"> → </tspan><tspan fill="#a5d6ff">AI agents · AI calling agents · business automation</tspan></text><text x="36" y="272" class="l" xml:space="preserve" style="animation-delay:2.31s"><tspan fill="#ff7b72">stack     </tspan><tspan fill="#8b949e"> → </tspan><tspan fill="#a5d6ff">React · Node.js · Python · PHP · PostgreSQL · MySQL · Tailwind</tspan></text><text x="36" y="304" class="l" xml:space="preserve" style="animation-delay:2.59s"><tspan fill="#7ee787">fenil@digitech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">ls ~/projects</tspan></text><text x="36" y="330" class="l" xml:space="preserve" style="animation-delay:2.87s"><tspan fill="#79c0ff">MyDoctorBook/  InteriorAutomate/  RetailOS/  FeSanSports/  AkashHospital/</tspan></text><text x="36" y="354" class="l" xml:space="preserve" style="animation-delay:3.15s"><tspan fill="#79c0ff">175C-Cafe/  KnockoutFitness/  ProTeamFitness/  TalentMatch/  CheckBarcode/</tspan></text><text x="36" y="386" class="l" xml:space="preserve" style="animation-delay:3.43s"><tspan fill="#7ee787">fenil@digitech</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./status --now</tspan></text><text x="36" y="412" class="l" xml:space="preserve" style="animation-delay:3.71s"><tspan fill="#7ee787">●</tspan><tspan fill="#e6edf3"> open to internships, freelance &amp; collaborations</tspan></text>
+  <rect x="36" y="424" width="10" height="18" fill="#7ee787" class="cur" style="animation-delay:3.99s,3.99s"/>
+  
+  <g transform="translate(850,253)">
+    <circle r="92" fill="none" stroke="url(#g)" stroke-width="3" opacity=".9" class="spin"/>
+    <circle r="72" fill="#161b22" stroke="#30363d"/>
+    <text text-anchor="middle" y="18" font-size="54" font-weight="800" fill="url(#g)" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">FP</text>
+  </g>
+</svg>
